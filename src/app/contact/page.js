@@ -148,7 +148,7 @@ export default function ContactPage() {
                       name="address"
                       type="text"
                       required
-                      placeholder="123 Hero Lane, Valrico FL"
+                      placeholder="123 Hero Lane, Wichita KS"
                       value={form.address}
                       onChange={handleChange}
                     />
@@ -194,7 +194,7 @@ export default function ContactPage() {
                   {[
                     { icon: '📞', label: 'Phone', value: '(813) 555-H2O-HERO' },
                     { icon: '📧', label: 'Email', value: 'heroes@h2oheroes.com' },
-                    { icon: '📍', label: 'Service Area', value: 'Valrico, FL & Surrounding Areas' },
+                    { icon: '📍', label: 'Service Area', value: 'Wichita, KS & Surrounding Areas' },
                     { icon: '🕐', label: 'Hours', value: 'Mon–Sat 7am–7pm, Sun 9am–5pm' },
                   ].map(({ icon, label, value }) => (
                     <div className="info-item" key={label}>

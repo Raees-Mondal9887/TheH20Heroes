@@ -1,9 +1,9 @@
 import '../styles/globals.css';
 
 export const metadata = {
-  title: 'H2O Heroes – Valrico FL Water Filtration',
+  title: 'H2O Heroes – Wichita KS Water Filtration',
   description:
-    'H2O Heroes Valrico FL — Free in-home water testing, same-day service, system installation, repair & custom sales. Your neighborhood water defense team.',
+    'H2O Heroes Wichita KS — Free in-home water testing, same-day service, system installation, repair & custom sales. Your neighborhood water defense team.',
 };
 
 export default function RootLayout({ children }) {

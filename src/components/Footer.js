@@ -4,7 +4,7 @@ export default function Footer() {
   return (
     <footer className="site-footer">
       <div className="container footer-inner">
-        <div>© 2025 The H2O Heroes — Valrico, Florida</div>
+        <div>© 2025 The H2O Heroes — Wichita, Kansas</div>
         <div className="footer-links">
           <Link href="/">Home</Link>
           <Link href="/about">Why Us</Link>

@@ -30,7 +30,7 @@ export default function HomePage() {
                   paddingLeft: 'max(16px, calc((100vw - 1180px) / 2 + 16px))',
                 }}
               >
-                <span className="eyebrow">VALRICO, FL WATER DEFENSE TEAM!</span>
+                <span className="eyebrow">Wichita, KS WATER DEFENSE TEAM!</span>
                 <h1 className="hero-h1">
                   Zap Bad Water.
                   <br />

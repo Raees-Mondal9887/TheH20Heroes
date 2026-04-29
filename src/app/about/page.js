@@ -27,7 +27,7 @@ export default function AboutPage() {
             <h1 style={{ textShadow: '4px 4px 0 var(--red), 8px 8px 0 #121212' }}>
               Why Choose Us?
             </h1>
-            <p>Four heroes. One mission. Cleaner water for every home in Valrico.</p>
+            <p>Four heroes. One mission. Cleaner water for every home in Wichita.</p>
           </div>
         </div>
 
@@ -49,7 +49,7 @@ export default function AboutPage() {
               <div className="about-copy">
                 <h2 className="section-title">Our Story</h2>
                 <p>
-                  The H2O Heroes were born from a simple frustration: families in Valrico deserved
+                  The H2O Heroes were born from a simple frustration: families in Wichita deserved
                   clean, safe water — but most companies made it complicated and expensive.
                 </p>
                 <p>
@@ -59,7 +59,7 @@ export default function AboutPage() {
                 </p>
                 <ul className="value-list">
                   {[
-                    { icon: '⚡', text: 'Same-day and next-day appointments available across Valrico', delay: '0.05s' },
+                    { icon: '⚡', text: 'Same-day and next-day appointments available across Wichita', delay: '0.05s' },
                     { icon: '🔬', text: 'Certified water quality specialists with years of hands-on experience', delay: '0.15s' },
                     { icon: '💰', text: 'Transparent pricing — we beat any written competitor quote', delay: '0.25s' },
                     { icon: '🏠', text: 'Locally owned and operated — your neighbors, not a franchise', delay: '0.35s' },

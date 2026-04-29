@@ -2,7 +2,7 @@ export default function Ticker() {
   const items = [
     '💧 FREE IN-HOME WATER TESTING',
     '⚡ SAME-DAY SERVICE AVAILABLE',
-    "🏆 VALRICO'S #1 WATER FILTRATION TEAM",
+    "🏆 WICHITA'S #1 WATER FILTRATION TEAM",
     '🔧 EXPERT INSTALL & REPAIR',
   ];
 
